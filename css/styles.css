@@ -1,0 +1,6 @@
+body{margin:0;font-family:Arial}
+header{background:#1f4e79;color:white;padding:10px}
+.container{display:flex;height:90vh}
+aside{width:320px;padding:10px;background:#f4f6f7;overflow:auto}
+#map{flex:1}
+select{width:100%;margin-bottom:10px;padding:5px}
